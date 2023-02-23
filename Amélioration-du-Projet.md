@@ -52,6 +52,7 @@ rôle administrateur.
 
 J’ai aussi permis la suppression des tâches seulement par les utilisateurs qui les ont
 créées.
+
 Un utilisateur ne pourra supprimer une tâche qu'il n'a pas créée , il n’aura
 pas de bouton supprimer. 
 
@@ -82,7 +83,9 @@ l'application avant de lancer les tests.
 ### Amélioration du code
 
 En passant aux versions plus récentes de Symfony et de PHP, le code et la
-performance s'est amélioré. Vous pouvez le constater sur les audits de performances
+performance s'est amélioré. 
+
+Vous pouvez le constater sur les audits de performances
 réalisés , surtout au niveau des résultats sur Codacy
 
 Grâce à la montée de version, on a pu utiliser l'autowiring permis par Symfony et qui permet une injection des bundles simplifié et performante.
